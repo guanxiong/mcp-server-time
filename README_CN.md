@@ -13,7 +13,7 @@
   "mcpServers": {
     "time-server": {
       "command": "npx",
-      "args": ["-y", "@guanxiong-shen/mcp-server-time"]
+      "args": ["-y", "@guanxiong/mcp-server-time"]
     }
   }
 }
@@ -47,7 +47,7 @@
 ### 发布前准备
 
 1. **更新 package.json**：
-   - npm 用户名：`@guanxiong-shen`
+   - npm 用户名：`@guanxiong`
    - 更新 author、repository 等信息
 
 2. **创建 GitHub 仓库**：

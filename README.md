@@ -1,8 +1,8 @@
 # MCP Server Time
 
-[![npm version](https://img.shields.io/npm/v/@guanxiong-shen/mcp-server-time)](https://www.npmjs.com/package/@guanxiong-shen/mcp-server-time)
+[![npm version](https://img.shields.io/npm/v/@guanxiong/mcp-server-time)](https://www.npmjs.com/package/@guanxiong/mcp-server-time)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Node.js Version](https://img.shields.io/node/v/@guanxiong-shen/mcp-server-time)](https://nodejs.org/)
+[![Node.js Version](https://img.shields.io/node/v/@guanxiong/mcp-server-time)](https://nodejs.org/)
 
 一个简单易用的 Model Context Protocol (MCP) 时间服务器，用于在 Cursor、Claude Desktop 等支持 MCP 的应用中方便地获取当前时间信息。
 
@@ -22,19 +22,19 @@
 
 ```bash
 # 在 MCP 配置中使用
-npx -y @guanxiong-shen/mcp-server-time
+npx -y @guanxiong/mcp-server-time
 ```
 
 ### 方式二：全局安装
 
 ```bash
-npm install -g @guanxiong-shen/mcp-server-time
+npm install -g @guanxiong/mcp-server-time
 ```
 
 ### 方式三：本地安装
 
 ```bash
-npm install @guanxiong-shen/mcp-server-time
+npm install @guanxiong/mcp-server-time
 ```
 
 ## 🚀 快速开始
@@ -50,7 +50,7 @@ npm install @guanxiong-shen/mcp-server-time
       "command": "npx",
       "args": [
         "-y",
-        "@guanxiong-shen/mcp-server-time"
+        "@guanxiong/mcp-server-time"
       ]
     }
   }
@@ -68,7 +68,7 @@ npm install @guanxiong-shen/mcp-server-time
       "command": "npx",
       "args": [
         "-y",
-        "@guanxiong-shen/mcp-server-time"
+        "@guanxiong/mcp-server-time"
       ]
     }
   }
@@ -226,7 +226,7 @@ AI：调用 get_time_info → 返回详细信息
 
 2. **手动测试服务器**：
    ```bash
-   npx -y @guanxiong-shen/mcp-server-time
+   npx -y @guanxiong/mcp-server-time
    ```
    应该无输出（使用 stdio 通信）
 
